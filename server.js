@@ -1,4 +1,9 @@
+Commit 1: Added comment for testing
+
+
 // server.js
+
+
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
@@ -24,6 +29,7 @@ app.use((req, res, next) => {
   console.log(`[${now}] ${req.method} ${req.url}`);
   next();
 });
+app.use('/images', express.static(path.join(__dirname, 'public', 'images')));
 
 // Static image middleware with error if file missing
 app.get('/images/:filename', (req, res) => {
@@ -165,3 +171,4 @@ async function start() {
 }
 
 start();
+// Commit test: added comment
