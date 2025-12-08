@@ -1,4 +1,3 @@
-Commit 1: Added comment for testing
 
 
 // server.js
@@ -171,4 +170,4 @@ async function start() {
 }
 
 start();
-// Commit test: added comment
+
